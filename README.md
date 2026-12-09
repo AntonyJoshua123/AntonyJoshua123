@@ -1,4 +1,4 @@
-```markdown
+markdown
 <!-- HEADER BANNER -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,100:2C5364&height=220&section=header&text=ANTONY%20JOSHUA&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=AI%20ENGINEER%20%7C%20SOFTWARE%20ENGINEER&descAlignY=58&descSize=18" width="100%" />
@@ -71,4 +71,4 @@
 <p align="center">
   <i>Always learning. Always building. Always exploring. 🚀</i>
 </p>
-```
+
